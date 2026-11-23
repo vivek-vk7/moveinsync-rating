@@ -1,35 +1,35 @@
 # MoveInSync Play Store: weekly summary
-Data: 2026-09-08 to 2026-10-10 | 265 reviews
+Data: 2026-09-08 to 2026-10-10 | 275 reviews
 
-**Average rating in sample:** 3.78 | **1-2 star share:** 29.4%
+**Average rating in sample:** 3.8 | **1-2 star share:** 29.1%
 
 ## Star distribution
-- 1 star: 70
+- 1 star: 72
 - 2 star: 8
 - 3 star: 4
-- 4 star: 10
-- 5 star: 173
+- 4 star: 11
+- 5 star: 180
 
 ## Top complaint themes (by share of 1-2 star reviews)
 | theme | owner | reviews | shareOfAllPct | shareOfLowPct | avgStars | ratingDrag |
 |---|---|---|---|---|---|---|
-| positive_or_other | No issue | 193 | 72.8 | 37.2 | 4.35 | -1.507 |
-| crash_performance | App fixable | 10 | 3.8 | 11.5 | 1.4 | 0.094 |
-| booking_failure | App fixable | 9 | 3.4 | 9 | 1.89 | 0.067 |
-| login_onboarding | App fixable | 6 | 2.3 | 7.7 | 1.17 | 0.061 |
-| ui_ux | App fixable | 11 | 4.2 | 7.7 | 3 | 0.034 |
-| live_tracking | App fixable | 11 | 4.2 | 6.4 | 2.91 | 0.038 |
+| positive_or_other | No issue | 200 | 72.7 | 36.3 | 4.37 | -1.53 |
+| crash_performance | App fixable | 11 | 4 | 11.3 | 1.64 | 0.09 |
+| booking_failure | App fixable | 9 | 3.3 | 8.8 | 1.89 | 0.065 |
+| login_onboarding | App fixable | 6 | 2.2 | 7.5 | 1.17 | 0.059 |
+| live_tracking | App fixable | 12 | 4.4 | 7.5 | 2.75 | 0.048 |
+| ui_ux | App fixable | 11 | 4 | 7.5 | 3 | 0.033 |
 
 ## Who owns the problem (1-2 star reviews)
-- App fixable: 44.9%
-- No issue: 37.2%
-- Mixed: 11.5%
-- Operational: 6.4%
+- App fixable: 45%
+- No issue: 36.3%
+- Mixed: 11.3%
+- Operational: 7.5%
 
 ## Last 3 months
 | month | reviews | avgStars | pctLow |
 |---|---|---|---|
-| 2026-09 | 186 | 3.82 | 28.5 |
+| 2026-09 | 196 | 3.83 | 28.1 |
 | 2026-10 | 79 | 3.71 | 31.6 |
 
 ## Version regressions (avg stars dropped >= 0.3 vs previous version)
@@ -38,7 +38,7 @@ Data: 2026-09-08 to 2026-10-10 | 265 reviews
 | 12.19.0 | 2026-09-21 | 103 | 3.59 | -0.31 | positive_or_other |
 
 ## Developer replies
-- replyRateAllPct: 0.8
+- replyRateAllPct: 0.7
 - replyRateLowPct: 1.3
 - medianReplyHours: -23848.6
 
@@ -56,4 +56,4 @@ Data: 2026-09-08 to 2026-10-10 | 265 reviews
 - (1★, 0 👍) your new update is a threat to person with medical condition. it just books you without informing if he's on waitlist or not. so annoying
 - (1★, 0 👍) 06-10-2026 even after booked the trip it keep sends the push notification that trip is not booked. old: Bring monthly view ,not just day view...
 
-## Official Play Store rating on 2026-11-16: NaN (NaN ratings)
+## Official Play Store rating on 2026-11-23: NaN (NaN ratings)
