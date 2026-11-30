@@ -182,5 +182,28 @@
   "star3": 0,
   "star4": 0,
   "star5": 0
+ },
+ {
+  "date": "2026-11-30",
+  "app": "employee",
+  "score": 4.642883,
+  "ratings": 116594,
+  "reviews": 23883,
+  "installs": "1,000,000+",
+  "star1": 7424,
+  "star2": 862,
+  "star3": 1174,
+  "star4": 6998,
+  "star5": 100131
+ },
+ {
+  "date": "2026-11-30",
+  "app": "driver",
+  "installs": "10+",
+  "star1": 0,
+  "star2": 0,
+  "star3": 0,
+  "star4": 0,
+  "star5": 0
  }
 ]
